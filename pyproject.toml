@@ -9,7 +9,7 @@ description = "Host-side tools for TI mmWave radar sensors: frame parsing, strea
 readme = "README.md"
 license = {text = "MIT"}
 authors = [{name = "Veda Prakash Mohanarangan"}]
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 dependencies = ["numpy"]
 
 [project.optional-dependencies]
