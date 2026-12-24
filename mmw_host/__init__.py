@@ -4,4 +4,5 @@ Formats follow TI's public documentation; see docs/FORMATS.md for the source of 
 Not affiliated with or endorsed by Texas Instruments."""
 from .frames import (MAGIC, HEADER_LEN, FrameHeader, Frame, parse_frame, iter_frames, build_frame,
                      TLV, ParseError)
-__version__ = "0.0.1"
+from . import track
+__version__ = "0.0.2"

@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "mmw-host"
-version = "0.0.1"
+version = "0.0.2"
 description = "Host-side tools for TI mmWave radar sensors: frame parsing, streaming assembly, record and replay"
 readme = "README.md"
 license = {text = "MIT"}
